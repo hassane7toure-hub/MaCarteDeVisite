@@ -1,0 +1,20 @@
+# ============================================================
+# Documents personnels sensibles (PII) — ne JAMAIS committer
+# CV, cartes d'identité, passeports, documents Word/Office
+# ============================================================
+*.docx
+*.doc
+*.pdf
+~$*
+
+# Photos d'identité hors assets publics du site
+Photo_ID.jpeg
+Photo_ID.jpg
+Photo_ID.png
+
+# ============================================================
+# Fichiers système / éditeur
+# ============================================================
+Thumbs.db
+.DS_Store
+desktop.ini
